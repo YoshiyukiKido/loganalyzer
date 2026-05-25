@@ -1,0 +1,21 @@
+[Sun Jun 15 15:30:05.168432 2025] [:notice] [pid 77557:tid 8765623424] FastCGI: process manager initialized (pid 77557)
+[Sun Jun 15 15:30:05.169535 2025] [mpm_event:notice] [pid 77556:tid 8765623424] AH00489: Apache/2.4.62 (Unix) OpenSSL/1.1.1w mod_fastcgi/mod_fastcgi-SNAP-0910052141 configured -- resuming normal operations
+[Sun Jun 15 15:30:05.169999 2025] [core:notice] [pid 77556:tid 8765623424] AH00094: Command line: '/Applications/MAMP/Library/bin/httpd'
+[Sun Jun 15 15:30:28.806385 2025] [mpm_event:notice] [pid 77556:tid 8765623424] AH00491: caught SIGTERM, shutting down
+[Sun Jun 15 15:30:28.818038 2025] [:alert] [pid 77557:tid 8765623424] (2)No such file or directory: FastCGI: read() from pipe failed (0)
+[Sun Jun 15 15:30:28.818284 2025] [:alert] [pid 77557:tid 8765623424] (2)No such file or directory: FastCGI: the PM is shutting down, Apache seems to have disappeared - bye
+[Sun Jun 15 15:48:15.194857 2025] [:notice] [pid 79739:tid 8765623424] FastCGI: process manager initialized (pid 79739)
+[Sun Jun 15 15:48:15.195406 2025] [mpm_event:notice] [pid 79738:tid 8765623424] AH00489: Apache/2.4.62 (Unix) OpenSSL/1.1.1w mod_fastcgi/mod_fastcgi-SNAP-0910052141 configured -- resuming normal operations
+[Sun Jun 15 15:48:15.195749 2025] [core:notice] [pid 79738:tid 8765623424] AH00094: Command line: '/Applications/MAMP/Library/bin/httpd'
+[Sun Jun 15 15:50:02.708859 2025] [authz_core:error] [pid 79741:tid 6158462976] [client 127.0.0.1:51319] AH01630: client denied by server configuration: /Applications/MAMP/htdocs/BookManager/.DS_Store
+[Sun Jun 15 15:50:44.965172 2025] [authz_core:error] [pid 79740:tid 6158462976] [client 127.0.0.1:51495] AH01630: client denied by server configuration: /Applications/MAMP/htdocs/Bookmanager/.DS_Store
+[Sun Jun 15 15:54:13.831112 2025] [authz_core:error] [pid 80060:tid 6158462976] [client 127.0.0.1:52366] AH01630: client denied by server configuration: /Applications/MAMP/htdocs/Bookmanager/.DS_Store
+[Sun Jun 15 16:01:12.349407 2025] [mpm_event:notice] [pid 79738:tid 8765623424] AH00491: caught SIGTERM, shutting down
+[Sun Jun 15 16:01:12.361081 2025] [:alert] [pid 79739:tid 8765623424] (4)Interrupted system call: FastCGI: read() from pipe failed (0)
+[Sun Jun 15 16:01:12.361354 2025] [:alert] [pid 79739:tid 8765623424] (4)Interrupted system call: FastCGI: the PM is shutting down, Apache seems to have disappeared - bye
+[Sun Jun 15 16:01:24.752339 2025] [:notice] [pid 82963:tid 8765623424] FastCGI: process manager initialized (pid 82963)
+[Sun Jun 15 16:01:24.753954 2025] [mpm_event:notice] [pid 82962:tid 8765623424] AH00489: Apache/2.4.62 (Unix) OpenSSL/1.1.1w mod_fastcgi/mod_fastcgi-SNAP-0910052141 configured -- resuming normal operations
+[Sun Jun 15 16:01:24.754347 2025] [core:notice] [pid 82962:tid 8765623424] AH00094: Command line: '/Applications/MAMP/Library/bin/httpd'
+[Sun Jun 15 16:05:16.919209 2025] [mpm_event:notice] [pid 82962:tid 8765623424] AH00491: caught SIGTERM, shutting down
+[Sun Jun 15 16:05:16.930985 2025] [:alert] [pid 82963:tid 8765623424] (2)No such file or directory: FastCGI: read() from pipe failed (0)
+[Sun Jun 15 16:05:16.931502 2025] [:alert] [pid 82963:tid 8765623424] (2)No such file or directory: FastCGI: the PM is shutting down, Apache seems to have disappeared - bye

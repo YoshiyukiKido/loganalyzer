@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>Apacheログ解析</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <h1>Apacheログ解析アプリ</h1>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="logfile" required>
+        <button type="submit">解析する</button>
+    </form>
+
+    {% if results %}
+        <h2>解析結果</h2>
+
+        <p>総アクセス数: {{ results.total_access }}</p>
+        <p>総転送バイト数: {{ results.total_bytes }}</p>
+
+        <h3>人気URL Top 10</h3>
+        <table border="1">
+            <tr>
+                <th>URL</th>
+                <th>アクセス数</th>
+            </tr>
+            {% for row in results.top_urls %}
+            <tr>
+                <td>{{ row["url"] }}</td>
+                <td>{{ row["count"] }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+
+        <h3>ステータスコード別件数</h3>
+        <canvas id="statusChart" width="400" height="200"></canvas>
+
+        <h3>アクセス元IP Top 10</h3>
+        <table border="1">
+            <tr>
+                <th>IP</th>
+                <th>アクセス数</th>
+            </tr>
+            {% for row in results.top_ips %}
+            <tr>
+                <td>{{ row["ip"] }}</td>
+                <td>{{ row["count"] }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+
+        <script>
+            const labels = [
+                {% for row in results.status_counts %}
+                    "{{ row['status'] }}",
+                {% endfor %}
+            ];
+
+            const data = [
+                {% for row in results.status_counts %}
+                    {{ row['count'] }},
+                {% endfor %}
+            ];
+
+            new Chart(document.getElementById("statusChart"), {
+                type: "bar",
+                data: {
+                    labels: labels,
+                    datasets: [{
+                        label: "ステータスコード別件数",
+                        data: data
+                    }]
+                }
+            });
+        </script>
+    {% endif %}
+</body>
+</html>
